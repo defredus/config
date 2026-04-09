@@ -1,0 +1,17 @@
+* {
+    /* Основные цвета — Catppuccin Mocha Black */
+    bg-col:        #0d0d0f;      /* почти чёрный */
+    bg-col-light:  #1a1a1d;      /* тёмно‑серый */
+    border-col:    #1a1a1d;
+    border-col-blue: #1a1a1d;
+
+    selected-col:  #1a1a1d;
+
+    /* Акцентные цвета — как в твоём Waybar */
+    blue:          #89b4fa;      /* Catppuccin Blue */
+    fg-col:        #cdd6f4;      /* основной текст */
+    fg-col2:       #f38ba8;      /* выделение */
+    grey:          #6c7086;      /* вторичный текст */
+
+    width: 600;
+}

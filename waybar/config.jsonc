@@ -1,0 +1,64 @@
+{
+  "layer": "top",
+  "position": "top",
+  "height": 32,
+  "margin-top": 15,
+  "margin-left": 8,
+  "margin-right": 8,
+  
+  "modules-left": ["hyprland/workspaces", "tray"],
+  "modules-center": ["clock"],
+  "modules-right": ["network", "bluetooth", "battery"],  // Added network & bluetooth
+  
+  "hyprland/workspaces": {
+    "disable-scroll": true,
+    "all-outputs": true,
+    "format": "{icon}",
+    "format-icons": {
+      "1": "○",
+      "2": "○",
+      "3": "○",
+      "4": "○",
+      "5": "○",
+      "active": "●",
+      "urgent": "!",
+      "default": "○"
+    },
+    "persistent-workspaces": {
+      "*": 5
+    }
+  },
+
+  "clock": {
+    "format": "{:%d %A %H:%M}",
+    "tooltip-format": "{:%A, %d %B %Y}"
+  },
+
+  "network": {
+    "format-wifi": "  {signalStrength}%",
+    "format-ethernet": "󰈀  Connected",
+    "format-disconnected": "  Offline",
+    "tooltip-format": "Network: {essid}\nSignal: {signalStrength}%\nIP: {ipaddr}",
+    "on-click": "networkmanager_dmenu",  // Opens WiFi menu
+    "on-click-right": "nm-connection-editor"  // Opens network settings
+  },
+
+  "bluetooth": {
+    "format": " {status}",
+    "format-disabled": "",  // Hide when Bluetooth is off
+    "format-off": "",
+    "format-on": "",
+    "format-connected": " {num_connections}",
+    "tooltip-format": "Bluetooth: {status}\n{device_enumerate}",
+    "tooltip-format-enumerate-connected": "{device_alias}",
+    "on-click": "blueman-manager",  // Opens Bluetooth manager
+    "on-click-right": "bluetoothctl power off"  // Toggle Bluetooth
+  },
+
+  "battery": {
+    "format": "{icon} {capacity}%",
+    "format-icons": ["󰂎", "󰁺", "󰁻", "󰁼", "󰁽", "󰁾", "󰁿", "󰂀", "󰁂", "󰁹"],
+    "format-charging": "󰂄 {capacity}%",
+    "format-full": "󰁹 {capacity}%"
+  }
+}

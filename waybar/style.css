@@ -1,0 +1,37 @@
+* {
+  font-family: "JetBrainsMono Nerd Font", monospace;
+  font-size: 13px;
+}
+
+window#waybar {
+  background-color: rgba(30,30, 46, 0.2);
+  color: #cdd6f4;
+  
+  /* Floating bar with margins */
+  margin-top: 8px;
+  margin-left: 8px;
+  margin-right: 8px;
+  margin-top: 8px; /* For top position */
+  
+  /* Rounded corners */
+  border-radius: 16px;
+  border: 2px solid #6c7086;
+}
+
+#workspaces button {
+  padding: 5px;
+  color: #cdd6f4;
+}
+
+#workspaces button.active {
+ color: #ffffff
+}
+
+#clock, #battery, #network, #cpu, #memory {
+  padding: 0 10px;
+}
+#tray {
+  margin-left: 20px;  /* Space between workspaces and tray */
+  padding: 0 5px;
+}
+
